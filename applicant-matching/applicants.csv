@@ -1,0 +1,91 @@
+applicant_id,skills,years
+A001,SQL;AWS;python;java;java,0
+A002,python;sql;git;psql;React;java;Amazon Web Services;Django,5
+A003,javascript;Amazon Web Services;React;sql;Git;Docker;django ;Postgres,2
+A004,SQL;python;sql;java;Django;Postgres;reactjs;javascript;GIT,4
+A005,python;JavaScript;Docker,4
+A006,docker;docker;Java;AWS;django ;PYTHON ,4
+A007,SQL;GIT;PostgreSQL;AWS;Docker;React;JS,0
+A008,Docker;React.js;GIT;Postgres;Docker;JS,1
+A009,psql;Django;Amazon Web Services;git;reactjs;Docker,1
+A010,AWS;java;Java;docker;Django,4
+A011,Django;reactjs;Java;reactjs;Git;JavaScript;Postgres,3
+A012,docker;GIT;java;Amazon Web Services;Django;React.js;py;psql,5
+A013,React;psql;Git;Docker,0
+A014,psql;Java;GIT,0
+A015,JavaScript;Amazon Web Services;Postgres,0
+A016,PYTHON ;Amazon Web Services;django ;PostgreSQL,5
+A017,java;Amazon Web Services;docker;PYTHON ;JS,1
+A018,SQL;Java;git;django ;docker;python;AWS,5
+A019,sql;React.js;AWS;React.js;git,4
+A020,PYTHON ;django ;javascript;Amazon Web Services;JavaScript,3
+A021,java;AWS;Docker;psql;GIT;py,4
+A022,React;Java;PostgreSQL,5
+A023,docker;Postgres;psql;React;Django;PYTHON ,3
+A024,docker;python;AWS;React.js;java,1
+A025,psql;java;Docker;React.js;SQL;Amazon Web Services;Django;JS;java,3
+A026,PostgreSQL;django ;docker;sql;Amazon Web Services,4
+A027,Django;sql;py;Docker;Postgres;Java;React.js,3
+A028,git;PYTHON ;JavaScript,2
+A029,py;Postgres;JS;reactjs;django ;PYTHON ;Docker,2
+A030,javascript;docker;Git;sql;django ;PostgreSQL,1
+A031,python;git;docker;javascript;git;reactjs;django ;sql,4
+A032,django ;AWS;py;docker,3
+A033,sql;java;Git;React;django ;AWS;docker,3
+A034,java;reactjs;django ;SQL;Docker;docker;JavaScript;Postgres;py,4
+A035,PostgreSQL;SQL;GIT;docker,2
+A036,GIT;Java;django ;JS;sql,5
+A037,JS;psql;sql;Django;docker;React.js;PYTHON ;java,1
+A038,Django;Docker;Git,0
+A039,React;Django;Amazon Web Services;Django;GIT;Java;PostgreSQL;SQL,2
+A040,React.js;docker;JavaScript;django ;AWS,3
+A041,PYTHON ;java;Docker;sql,3
+A042,JS;Amazon Web Services;Postgres;Docker;Java;sql;Amazon Web Services;git;django ,0
+A043,reactjs;Django;Java;PostgreSQL;Amazon Web Services;SQL;Python;docker,1
+A044,SQL;reactjs;psql;React,3
+A045,Docker;Postgres;SQL;Postgres;Amazon Web Services,4
+A046,docker;Python;React.js;Java;Postgres,4
+A047,java;JS;py;React,5
+A048,Django;React.js;psql;Amazon Web Services;Docker;python;JS,2
+A049,PostgreSQL;sql;Git;AWS;docker;React.js;javascript,1
+A050,django ;Git;reactjs;Java;Postgres;JavaScript;Docker;django ;python,0
+A051,JavaScript;PYTHON ;GIT;React.js;docker;javascript,0
+A052,git;Python;Python;AWS;java,2
+A053,javascript;sql;Postgres;Django,5
+A054,JS;docker;PYTHON ;GIT,3
+A055,git;java;PostgreSQL,0
+A056,Python;React.js;AWS;sql;docker;Django;psql;JS,5
+A057,javascript;SQL;PostgreSQL;PYTHON ;Docker;Java;GIT;React.js,1
+A058,javascript;sql;reactjs;PostgreSQL;Python;Git;Java;psql,5
+A059,PYTHON ;javascript;React;Docker;Amazon Web Services;GIT,3
+A060,java;Git;Python;Postgres;JavaScript;Amazon Web Services,0
+A061,SQL;django ;Docker;React.js;javascript;PostgreSQL;AWS,4
+A062,java;git;Java;PYTHON ;JS;Docker,0
+A063,PostgreSQL;PostgreSQL;python;AWS;GIT,4
+A064,java;Django;javascript;AWS;PostgreSQL;Git;React;docker,2
+A065,reactjs;Docker;javascript;Amazon Web Services,2
+A066,django ;py;React;AWS;Python;GIT;psql,3
+A067,JS;React.js;sql;Docker;Postgres;Java,5
+A068,sql;Django;docker;Git;SQL,3
+A069,React;PostgreSQL;Docker;git;Amazon Web Services;JavaScript;python;AWS,5
+A070,GIT;PostgreSQL;reactjs;AWS;javascript;Python;java;docker,4
+A071,django ;git;React.js;Docker;Python;Amazon Web Services,0
+A072,Docker;Java;React;sql;Java;python;git,4
+A073,Docker;python;py;React;javascript,4
+A074,Docker;sql;AWS;PostgreSQL,1
+A075,SQL;Java;docker,5
+A076,AWS;JS;Django;java;SQL,4
+A077,GIT;Postgres;Amazon Web Services;Django;sql,3
+A078,Python;GIT;React;java;docker,0
+A079,java;javascript;git;SQL,2
+A080,React.js;JS;java;Postgres;docker;Django;PYTHON ;docker,1
+A081,django ;django ;docker;React;Postgres;AWS,0
+A082,django ;java;reactjs;PostgreSQL,1
+A083,Amazon Web Services;django ;Amazon Web Services;Docker;JavaScript,1
+A084,java;py;React.js;SQL;AWS;Git;Docker,1
+A085,django ;Docker;AWS;sql,3
+A086,SQL;docker;GIT;javascript;java,0
+A087,django ;SQL;javascript;Docker;Python,0
+A088,git;py;Docker,5
+A089,javascript;Java;python;Amazon Web Services;React;sql;GIT;django ,5
+A090,AWS;Django;sql;Git;React;PostgreSQL;javascript,1

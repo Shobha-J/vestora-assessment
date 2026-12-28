@@ -1,0 +1,6 @@
+job_id,must_have,nice_to_have
+J1,python;sql,django;postgresql;git
+J2,javascript;react,git;python;aws
+J3,python;docker,aws;git;sql
+J4,java;sql,docker;postgresql
+J5,react;postgresql,python;docker;javascript
